@@ -44,11 +44,11 @@ Only wheat works; other sheep foods have no effect on a sheared sheep's wool. Th
 
 | | NeoForge | Forge | Fabric |
 |---|---|---|---|
-| Minecraft | 26.3 | 26.3 | 26.3 |
-| Loader | NeoForge 26.3.0.0-beta or newer | Forge 66.0.0 or newer | Fabric Loader 0.18.2 or newer |
-| Jar | `sheepwoolregrowth-neoforge-26.3-<version>.jar` | `sheepwoolregrowth-forge-26.3-<version>.jar` | `sheepwoolregrowth-fabric-26.3-<version>.jar` |
+| Minecraft | 26.4 to 26.4.1 | 26.4 to 26.4.1 | 26.4 to 26.4.1 |
+| Loader | NeoForge 26.4.0.0-beta or newer | Forge 67.0.0 or newer | Fabric Loader 0.18.2 or newer |
+| Jar | `sheepwoolregrowth-neoforge-26.4-26.4.1-<version>.jar` | `sheepwoolregrowth-forge-26.4-26.4.1-<version>.jar` | `sheepwoolregrowth-fabric-26.4-26.4.1-<version>.jar` |
 
-On Minecraft 26.3, NeoForge and Forge are separate loaders that do not run each other's mods, so each has its own jar. Pick the jar that matches your server's loader.
+On Minecraft 26.4 to 26.4.1, NeoForge and Forge are separate loaders that do not run each other's mods, so each has its own jar. Pick the jar that matches your server's loader.
 
 The Fabric version does not need Fabric API.
 
@@ -70,7 +70,7 @@ The world opens normally. The mod saves nothing of its own: sheep keep the wool 
 
 ## Compatibility
 
-- Mods that cancel a right-click on an entity through the loader's own hook (the `EntityInteract` event on NeoForge and Forge, `UseEntityCallback` in Fabric API) run before this mod. When they cancel the click, the wool does not grow and no wheat is used.
+- Mods that cancel a right-click on an entity through the loader's own hook (the `EntityInteract` event on NeoForge, `EntityInteractSpecific` on Forge, `UseEntityCallback` in Fabric API) run before this mod. When they cancel the click, the wool does not grow and no wheat is used.
 
 ## Building from source
 
