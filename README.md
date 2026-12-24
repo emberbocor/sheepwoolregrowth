@@ -70,7 +70,7 @@ The world opens normally. The mod saves nothing of its own: sheep keep the wool 
 
 ## Compatibility
 
-- Mods that cancel a right-click on an entity through the loader's own hook (the `EntityInteract` event on NeoForge and Forge, `UseEntityCallback` in Fabric API) run before this mod. When they cancel the click, the wool does not grow and no wheat is used.
+- Mods that cancel a right-click on an entity through the loader's own hook (the `EntityInteract` event on NeoForge, `EntityInteractSpecific` on Forge, `UseEntityCallback` in Fabric API) run before this mod. When they cancel the click, the wool does not grow and no wheat is used.
 
 ## Building from source
 
